@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saúde Urbana</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+    :root {
+      --amarelo: #ffdf00;
+      --amarelo-escuro: #bfa600;
+      --fundo: #f8f8ef;
+      --texto: #333;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--fundo);
+      color: var(--texto);
+    }
+
+    /* Cabeçalho */
+    header {
+      background: linear-gradient(90deg, var(--amarelo), var(--amarelo-escuro));
+      border-radius: 15px;
+      margin: 20px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      font-weight: 700;
+      color: #222;
+    }
+
+    header p {
+      margin: 5px 0 10px;
+      font-size: 15px;
+      color: #444;
+    }
+
+    /* Menu */
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .menu a {
+      background-color: white;
+      color: #333;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background-color: #333;
+      color: #fff;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 100px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 38px;
+      color: #bfa600;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .imagem {
+      margin-top: 30px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      width: 80%;
+      display: inline-block;
+    }
+
+    .imagem img {
+      width: 100%;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0;
+      font-size: 14px;
+      color: #777;
+    }
+
+    a.credito {
+      font-size: 12px;
+      color: #777;
+      text-decoration: none;
+    }
+
+    a.credito:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Saúde Urbana</h1>
+    <p>Como as cidades influenciam o bem-estar da população</p>
+
+    <div class="menu">
+      <a href="#inicio">Início</a>
+      <a href="#causas">Causas</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#conclusao">Conclusão</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>O que é Saúde Urbana?</h2>
+      <p>A saúde urbana está relacionada à forma como o ambiente das cidades afeta a qualidade de vida das pessoas. Fatores como saneamento básico, poluição, mobilidade e espaços verdes influenciam diretamente o bem-estar físico e mental.</p>
+
+      <div class="imagem">
+        <img src="https://img.freepik.com/vetores-premium/pessoas-saudaveis-fazendo-ioga-esporte-no-parque-urbano-da-cidade-grupo-de-pessoas-exercitando-na-natureza-juntos-paisagem-urbana-area-de-lazer-com-homens-e-mulheres-na-aula-de-ioga-fazendo-exercicios-ao-ar-livre_16116856.jpg" alt="Pessoas praticando ioga em parque urbano">
+      </div>
+
+      <p><a class="credito" href="https://br.freepik.com/vetores-premium/pessoas-saudaveis-fazendo-ioga-esporte-no-parque-urbano-da-cidade-grupo-de-pessoas-exercitando-na-natureza-juntos-paisagem-urbana-area-de-lazer-com-homens-e-mulheres-na-aula-de-ioga-fazendo-exercicios-ao-ar-livre_16116856.htm">Imagem por br.freepik.com</a></p>
+    </section>
+
+    <section id="causas">
+      <h2>Causas dos Problemas Urbanos</h2>
+      <p>O crescimento desordenado das cidades gera diversos problemas que afetam a saúde da população. A falta de saneamento, o excesso de poluição e a ausência de áreas verdes aumentam o risco de doenças respiratórias, estresse e sedentarismo.</p>
+      <p>Além disso, o trânsito intenso e o barulho constante prejudicam o descanso e a saúde mental dos moradores.</p>
+    </section>
+
+    <section id="solucoes">
+      <h2>Soluções e Melhorias</h2>
+      <p>As cidades podem se tornar mais saudáveis com políticas públicas que priorizem o transporte sustentável, parques, ciclovias e infraestrutura de saneamento básico. O incentivo ao uso de bicicletas e à criação de espaços de convivência também contribuem para uma vida urbana mais equilibrada.</p>
+    </section>
+
+    <section id="conclusao">
+      <h2>Conclusão</h2>
+      <p>Promover a saúde urbana é investir na qualidade de vida de todos. Quando a cidade é planejada com cuidado, ela se transforma em um espaço de bem-estar, convivência e oportunidades para viver melhor.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Trabalho Escolar — Saúde Urbana © 2025</p>
+  </footer>
+
+</body>
+</html>
+
